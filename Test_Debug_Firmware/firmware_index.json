@@ -5,37 +5,20 @@
       "version": "v0.0.1",
       "filename": "firmware_v0.0.1.bin",
       "url": "/msufi25/ESP-32S_Firmware_Update/main/Test_Debug_Firmware/firmware_v0.0.1.bin",
-      "md5": "7c86c666568701737c62909f7c290901",
-      "build_time": "2026-11-23 19:41:27",
+      "md5": "d04a5ae447e6994756150582e2fadd48",
+      "build_time": "2026-12-30 19:19:43",
       "changelog": [
-        "## Added",
-        "- Base version with initial version number.",
-        "- Device MAC address & ID display.",
-        "- OTA update via trigger switches.",
-        "- SPIFFS formatting via trigger switches.",
-        "- LED driver for indicator functions.",
-        "- Changelog feature for firmware update references & scripting.",
-        "- OTA progress reporting to ThingsBoard widget for monitoring.",
-        "## Changed",
-        "- OTA chunk size set to 64 bytes.",
-        "## Removed",
-        "- Serial debugging output disabled for production build."
+        "- No changelog entry."
       ]
     },
     {
       "version": "v0.0.2",
       "filename": "firmware_v0.0.2.bin",
       "url": "/msufi25/ESP-32S_Firmware_Update/main/Test_Debug_Firmware/firmware_v0.0.2.bin",
-      "md5": "1791589d64f21e5c5130911de7186a95",
-      "build_time": "2026-11-23 19:47:40",
+      "md5": "9d922894f666796b92c67d64576aba2d",
+      "build_time": "2026-12-30 19:22:36",
       "changelog": [
-        "## Added",
-        "- Lookup table array for structured data access.",
-        "## Changed",
-        "- \"DEBUG_PRINTF\" macro now will have \"static char msg[64]\" for centralised debug buffer.",
-        "- Standardised debug output handling, removed local buffer in all functions.",
-        "## Removed",
-        "- Redundant function prototypes from \"main.c\"."
+        "- No changelog entry."
       ]
     }
   ]
