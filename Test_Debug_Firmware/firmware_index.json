@@ -1,5 +1,5 @@
 {
-  "target_version": "v0.0.3",
+  "target_version": "v0.0.4",
   "firmwares": [
     {
       "version": "v0.0.1",
@@ -39,6 +39,20 @@
         "- Seperate function for modbus and compile data.",
         "- Clean and adding new code for modbus file.",
         "- New multitasking code, replacing timeseq function."
+      ]
+    },
+    {
+      "version": "v0.0.4",
+      "filename": "firmware_v0.0.4.bin",
+      "url": "/msufi25/ESP-32S_Firmware_Update/main/Test_Debug_Firmware/firmware_v0.0.4.bin",
+      "md5": "c3352388bfbb4f0c416c0b80ea08ff95",
+      "ota_api": 2,
+      "build_time": "2026-12-30 20:28:35",
+      "changelog": [
+        "## Added",
+        "- Add timer interval drop down section in wifimanager registration portal.",
+        "- Add customisable wifimanager registration page.",
+        "- All debug messages will refer table array form."
       ]
     }
   ]
